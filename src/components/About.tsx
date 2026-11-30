@@ -1,11 +1,15 @@
 import { useState } from 'react';
 import { CheckCircle2, Clock, Target, Compass } from 'lucide-react';
 import { useApp } from '@/context';
+import { services } from '@/i18n';
+import { toFaDigits } from '@/lib/order';
 import aboutCraftImg from '@/assets/images/about_craft_studio_1795786914799.jpg';
 
 export function About() {
   const { t, isFa } = useApp();
   const [imgError, setImgError] = useState(false);
+
+  const activeServicesCount = services.filter((s) => !s.soon).length;
 
   const features = [
     {
@@ -28,7 +32,7 @@ export function About() {
     },
     {
       icon: <Target className="w-5 h-5 text-primary-600 dark:text-primary-400" />,
-      stat: isFa ? '۲۵+' : '25+',
+      stat: isFa ? `${toFaDigits(activeServicesCount)}+` : `${activeServicesCount}+`,
       title: t.about.s4Title,
       desc: t.about.s4Desc,
     },

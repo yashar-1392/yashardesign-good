@@ -13,6 +13,8 @@ import { Footer } from '@/components/Footer';
 import { OrderMethodModal } from '@/components/OrderMethodModal';
 import { OrderPage } from '@/components/OrderPage';
 import { TrackPage } from '@/components/TrackPage';
+import { AdSliderBanner } from '@/components/AdSliderBanner';
+import { CornerAdPopup } from '@/components/CornerAdPopup';
 
 type Route = 'home' | 'order' | 'track';
 
@@ -101,6 +103,7 @@ function AppContent() {
             <Hero onOrder={() => openOrder()} />
             <Services onOrder={(id) => openOrder(id)} />
             <OfferBanner onOrder={() => openOrder()} />
+            <AdSliderBanner />
             <GoogleFollow />
             <About />
             <Process />
@@ -132,6 +135,8 @@ function AppContent() {
         onClose={() => setMethodOpen(false)}
         onSiteOrder={goOrder}
       />
+
+      <CornerAdPopup />
     </div>
   );
 }

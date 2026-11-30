@@ -25,6 +25,8 @@ export const serviceCategoryMap: Record<string, Exclude<ServiceCategory, 'all'>>
   'seo': 'web',
   'digital-menu': 'web',
   'smart-card': 'web',
+  'landing-page': 'web',
+  'smart-form': 'web',
   'telegram-bot': 'ai',
   'ai-tool': 'ai',
   'tts': 'ai',
@@ -34,6 +36,7 @@ export const serviceCategoryMap: Record<string, Exclude<ServiceCategory, 'all'>>
   'visual-identity': 'design',
   'powerpoint': 'design',
   'stickers': 'design',
+  'ui-ux-figma': 'design',
   'video': 'media',
   'translation': 'media',
   'copywriting': 'media',
@@ -330,6 +333,51 @@ export const services: Service[] = [
     },
     price: { fa: '۱۰۰.۰۰۰ تا ۳۵۰.۰۰۰', en: '100K – 350K' },
     studentPrice: { fa: '۷۰.۰۰۰ تا ۲۵۰.۰۰۰', en: '70K – 250K' },
+  },
+  {
+    id: 'landing-page',
+    icon: 'Rocket',
+    title: { fa: 'طراحی لندینگ‌پیج کمپین و فروش', en: 'Campaign & Sales Landing Page' },
+    desc: {
+      fa: 'صفحه تک‌صفحه‌ای و پرسرعت مخصوص تبلیغات، معرفی دوره یا یک محصول خاص (سبک‌تر و اقتصادی‌تر از سایت شرکتی کامل).',
+      en: 'Fast single-page design for ad campaigns, courses, or flagship products (lighter and more affordable than a full corporate site).',
+    },
+    details: {
+      fa: 'طراحی و پیاده‌سازی لندینگ‌پیج تبلیغاتی و فروش با سرعت بارگذاری بالا، ساختار اقناع‌کننده، بخش معرفی مزایا، سوالات متداول و فرم ثبت‌نام یا دکمه خرید مستقیم. گزینه‌ای سبک‌تر، سریع‌تر و اقتصادی‌تر نسبت به وب‌سایت شرکتی کامل برای کمپین‌ها، دوره‌های آموزشی و معرفی محصول.',
+      en: 'Design and development of high-speed promotional and sales landing pages with a conversion-focused layout, benefits showcase, FAQ, and signup or direct purchase CTA. Lighter, faster, and more affordable than a full corporate website.',
+    },
+    price: { fa: '۸۰۰.۰۰۰ تا ۲.۵۰۰.۰۰۰', en: '800K – 2.5M' },
+    studentPrice: { fa: '۳۵۰.۰۰۰ تا ۹۵۰.۰۰۰', en: '350K – 950K' },
+  },
+  {
+    id: 'ui-ux-figma',
+    icon: 'Figma',
+    title: { fa: 'طراحی رابط کاربری اختصاصی (UI/UX در فیگما)', en: 'Custom UI/UX Design (Figma)' },
+    desc: {
+      fa: 'مناسب برای کارفرماها یا دانشجویانی که فقط طرح گرافیکی سایت یا اپلیکیشن را برای ارائه یا برنامه‌نویسی می‌خواهند.',
+      en: 'Ideal for clients or students who only need the visual UI/UX mockup of a website or app for presentations or development.',
+    },
+    details: {
+      fa: 'طراحی تخصصی رابط کاربری (UI) و تجربه کاربری (UX) وب‌سایت، پنل مدیریت یا اپلیکیشن موبایل در محیط فیگما (Figma) با سیستم طراحی منظم، کامپوننت‌های آماده، نسخه موبایل و دسکتاپ و پروتوتایپ تعاملی برای ارائه پروژه‌ها یا تحویل مستقیم به تیم برنامه‌نویسی.',
+      en: 'Professional UI/UX design for websites, dashboards, or mobile apps in Figma with a clean design system, reusable components, responsive desktop/mobile frames, and interactive prototypes for pitches or developer handoff.',
+    },
+    price: { fa: '۵۰۰.۰۰۰ تا ۲.۰۰۰.۰۰۰', en: '500K – 2M' },
+    studentPrice: { fa: '۲۰۰.۰۰۰ تا ۸۰۰.۰۰۰', en: '200K – 800K' },
+  },
+  {
+    id: 'smart-form',
+    icon: 'ClipboardCheck',
+    title: { fa: 'ساخت فرم هوشمند، ثبت‌نام و آزمون آنلاین', en: 'Smart Forms, Registration & Online Quizzes' },
+    desc: {
+      fa: 'بسیار پربازده برای معلمان، آموزشگاه‌ها، رویدادها و کلینیک‌ها با خروجی اکسل و اطلاع‌رسانی در پیام‌رسان.',
+      en: 'High-impact solution for teachers, academies, events, and clinics with Excel export and instant messenger alerts.',
+    },
+    details: {
+      fa: 'طراحی و پیاده‌سازی فرم‌های هوشمند شرطی، فرم ثبت‌نام رویداد و دوره، نوبت‌دهی کلینیک و آزمون‌های آنلاین زمان‌دار با تصحیح خودکار، نمایش کارنامه، خروجی اکسل و ارسال آنی پاسخ‌ها به پیام‌رسان بله یا تلگرام.',
+      en: 'Custom smart conditional forms, course/event registration, clinic booking, and timed online quizzes with auto-grading, instant scorecards, Excel export, and real-time Bale or Telegram notifications.',
+    },
+    price: { fa: '۲۰۰.۰۰۰ تا ۸۰۰.۰۰۰', en: '200K – 800K' },
+    studentPrice: { fa: '۹۰.۰۰۰ تا ۳۵۰.۰۰۰', en: '90K – 350K' },
   },
   {
     id: 'custom',
